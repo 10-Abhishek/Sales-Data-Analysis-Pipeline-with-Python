@@ -1,0 +1,51 @@
+Order ID,Order Date,Ship Mode,Customer Name,Segment,Region,Category,Sub-Category,Sales,Quantity,Discount,Profit
+1001,2022-01-05,Standard Class,John Smith,Consumer,East,Technology,Phones,450.0,2,0.1,85.0
+1002,2022-01-08,Second Class,Jane Doe,Corporate,West,Office Supplies,Binders,35.5,3,0.0,12.0
+1003,2022-01-15,First Class,Bob Lee,Consumer,South,Furniture,Chairs,320.0,1,0.2,40.0
+1004,2022-02-03,Standard Class,Alice Ray,Home Office,Central,Technology,Accessories,120.0,1,0.0,30.0
+1005,2022-02-10,Second Class,Tom Hill,Consumer,East,Office Supplies,Paper,18.0,5,0.0,7.5
+1006,2022-02-18,Standard Class,Sara Kim,Corporate,West,Furniture,Tables,680.0,1,0.1,60.0
+1007,2022-03-01,First Class,Mike Tan,Consumer,South,Technology,Phones,510.0,1,0.0,95.0
+1008,2022-03-14,Standard Class,Nina Patel,Corporate,East,Office Supplies,Storage,75.0,2,0.0,18.0
+1009,2022-03-20,Second Class,Eric Brown,Consumer,Central,Furniture,Bookcases,215.0,1,0.15,20.0
+1010,2022-04-02,Standard Class,Lucy Chen,Home Office,West,Technology,Accessories,88.0,2,0.0,22.0
+1011,2022-04-11,Standard Class,David Wu,Consumer,East,Office Supplies,Binders,42.0,4,0.2,8.0
+1012,2022-04-22,First Class,Amy Scott,Corporate,South,Technology,Phones,399.0,1,0.0,75.0
+1013,2022-05-05,Standard Class,Paul Green,Consumer,West,Furniture,Chairs,275.0,1,0.1,30.0
+1014,2022-05-13,Second Class,Emma White,Corporate,Central,Office Supplies,Paper,22.0,6,0.0,9.0
+1015,2022-05-28,Standard Class,Chris Black,Home Office,East,Technology,Machines,950.0,1,0.0,130.0
+1016,2022-06-07,First Class,Rachel Adams,Consumer,West,Furniture,Tables,590.0,1,0.2,50.0
+1017,2022-06-15,Standard Class,Jason Hall,Corporate,South,Office Supplies,Storage,65.0,3,0.0,15.0
+1018,2022-06-24,Second Class,Karen Young,Consumer,Central,Technology,Phones,480.0,2,0.1,88.0
+1019,2022-07-04,Standard Class,Brian King,Home Office,East,Office Supplies,Binders,29.0,2,0.0,10.0
+1020,2022-07-19,First Class,Megan Turner,Consumer,West,Furniture,Chairs,310.0,1,0.0,55.0
+1021,2022-07-30,Standard Class,Steven Lopez,Corporate,South,Technology,Accessories,105.0,2,0.0,25.0
+1022,2022-08-08,Second Class,Laura Moore,Consumer,Central,Office Supplies,Paper,16.0,4,0.0,6.0
+1023,2022-08-21,Standard Class,Kevin Clark,Home Office,East,Furniture,Bookcases,195.0,1,0.1,18.0
+1024,2022-09-02,First Class,Diana Lewis,Consumer,West,Technology,Phones,530.0,1,0.0,100.0
+1025,2022-09-17,Standard Class,Ryan Walker,Corporate,South,Office Supplies,Storage,55.0,2,0.0,12.0
+1026,2022-09-28,Second Class,Sandra Allen,Consumer,Central,Furniture,Tables,720.0,1,0.15,65.0
+1027,2022-10-05,Standard Class,Gary Harris,Home Office,East,Technology,Machines,875.0,1,0.0,115.0
+1028,2022-10-14,First Class,Patricia Nelson,Consumer,West,Office Supplies,Binders,38.0,3,0.0,14.0
+1029,2022-10-25,Standard Class,Donald Carter,Corporate,South,Furniture,Chairs,290.0,1,0.2,28.0
+1030,2022-11-02,Second Class,Betty Mitchell,Consumer,Central,Technology,Phones,460.0,1,0.1,80.0
+1031,2022-11-11,Standard Class,George Perez,Home Office,East,Office Supplies,Paper,20.0,5,0.0,8.0
+1032,2022-11-22,First Class,Nancy Roberts,Consumer,West,Furniture,Tables,640.0,1,0.1,58.0
+1033,2022-12-03,Standard Class,Edward Evans,Corporate,South,Technology,Accessories,115.0,3,0.0,28.0
+1034,2022-12-14,Second Class,Helen Turner,Consumer,Central,Office Supplies,Storage,70.0,2,0.0,16.0
+1035,2022-12-28,Standard Class,Frank Thomas,Home Office,East,Furniture,Bookcases,225.0,1,0.0,22.0
+1036,2023-01-06,First Class,Carol Jackson,Consumer,West,Technology,Phones,495.0,1,0.0,90.0
+1037,2023-01-18,Standard Class,Jack White,Corporate,South,Office Supplies,Binders,44.0,4,0.2,9.0
+1038,2023-02-07,Second Class,Rose Harris,Consumer,Central,Furniture,Chairs,335.0,1,0.1,42.0
+1039,2023-02-19,Standard Class,Henry Martin,Home Office,East,Technology,Machines,1020.0,1,0.0,140.0
+1040,2023-03-01,First Class,Anna Thompson,Consumer,West,Office Supplies,Paper,25.0,6,0.0,10.0
+1041,2023-03-15,Standard Class,Mark Garcia,Corporate,South,Furniture,Tables,700.0,1,0.2,62.0
+1042,2023-04-04,Second Class,Julia Martinez,Consumer,Central,Technology,Phones,520.0,2,0.1,98.0
+1043,2023-04-20,Standard Class,Peter Robinson,Home Office,East,Office Supplies,Storage,80.0,3,0.0,20.0
+1044,2023-05-09,First Class,Olivia Clark,Consumer,West,Furniture,Bookcases,240.0,1,0.15,24.0
+1045,2023-05-23,Standard Class,Samuel Rodriguez,Corporate,South,Technology,Accessories,130.0,2,0.0,32.0
+1046,2023-06-05,Second Class,Sophia Lewis,Consumer,Central,Office Supplies,Binders,33.0,3,0.0,11.0
+1047,2023-06-18,Standard Class,James Lee,Home Office,East,Furniture,Chairs,305.0,1,0.0,50.0
+1048,2023-07-02,First Class,Isabella Walker,Consumer,West,Technology,Phones,545.0,1,0.0,105.0
+1049,2023-07-16,Standard Class,Benjamin Hall,Corporate,South,Office Supplies,Paper,19.0,5,0.0,7.0
+1050,2023-08-01,Standard Class,Mia Allen,Consumer,Central,Furniture,Tables,660.0,1,0.1,55.0
